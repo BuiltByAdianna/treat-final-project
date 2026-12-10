@@ -1240,6 +1240,10 @@ MOBILE RESPONSIVENESS ↓
 
 @media (max-width: 1024px) {
 
+    .nav__links {
+        display: none;
+    }
+
     .btn__menu {
         display: block;
     }
